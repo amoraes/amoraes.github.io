@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <clipPath id="squircle">
+      <rect x="0" y="0" width="108" height="108" rx="24" ry="24"/>
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#112138"/>
+      <stop offset="100%" stop-color="#0D2B36"/>
+    </linearGradient>
+    <radialGradient id="ambientGlow" cx="74" cy="34" r="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="areaGrad" x1="54" y1="33" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="28" y1="68" x2="78" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#00E676"/>
+      <stop offset="100%" stop-color="#A7F3D0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#squircle)">
+    <!-- Deep midnight navy to emerald-slate gradient background -->
+    <rect width="108" height="108" fill="url(#bgGrad)"/>
+
+    <!-- Ambient emerald glow -->
+    <circle cx="74" cy="34" r="38" fill="url(#ambientGlow)"/>
+
+    <!-- Subtle chart gridlines -->
+    <path d="M14,30H94M14,48H94M14,66H94M14,82H94" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="0.7"/>
+    <path d="M30,14V94M54,14V94M78,14V94" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="0.7"/>
+
+    <!-- Ascending volume bars -->
+    <rect x="26" y="61" width="11" height="20" rx="3" fill="#3B82F6" fill-opacity="0.26"/>
+    <rect x="41" y="51" width="11" height="30" rx="3" fill="#3B82F6" fill-opacity="0.34"/>
+    <rect x="56" y="42" width="11" height="39" rx="3" fill="#10B981" fill-opacity="0.40"/>
+    <rect x="71" y="34" width="11" height="47" rx="3" fill="#00E676" fill-opacity="0.54"/>
+
+    <!-- Area fill beneath trend line -->
+    <path d="M25,70L43,54L56,61L80,31L80,81L25,81Z" fill="url(#areaGrad)"/>
+
+    <!-- Soft drop glow under trend line -->
+    <path d="M25,70L43,54L56,61L80,31" fill="none" stroke="#00E676" stroke-opacity="0.24" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Crisp rising bullish stock line -->
+    <path d="M25,70L43,54L56,61L80,31" fill="none" stroke="url(#lineGrad)" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Upward trend arrowhead -->
+    <path d="M68.5,30.8L80.5,30.2L80,42.2" fill="none" stroke="#00E676" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Data point nodes -->
+    <circle cx="43" cy="54" r="2.7" fill="#FFFFFF"/>
+    <circle cx="56" cy="61" r="2.7" fill="#FFFFFF"/>
+  </g>
+</svg>

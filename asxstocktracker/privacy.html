@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — ASX Stock Tracker</title>
+    <meta name="description" content="Privacy Policy for the ASX Stock Tracker Android application by Alessandro Moraes.">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-base: #090E17;
+            --bg-surface: #0E1522;
+            --bg-card: #141C2B;
+            --border-subtle: rgba(148, 163, 184, 0.14);
+            --border-strong: rgba(148, 163, 184, 0.24);
+            --text-primary: #F8FAFC;
+            --text-secondary: #CBD5E1;
+            --text-muted: #94A3B8;
+            --accent-emerald: #10B981;
+            --accent-emerald-bright: #00E676;
+            --accent-blue: #60A5FA;
+            --accent-blue-bg: rgba(37, 99, 235, 0.18);
+            --radius-md: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page-bg {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: -1;
+            background:
+                radial-gradient(ellipse 65% 40% at 80% -5%, rgba(0, 230, 118, 0.09), transparent 65%),
+                radial-gradient(ellipse 50% 35% at 15% 15%, rgba(37, 99, 235, 0.1), transparent 60%),
+                linear-gradient(180deg, #090E17 0%, #0B1220 100%);
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(9, 14, 23, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .nav-inner {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0.85rem 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.02rem;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .brand img {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+        }
+
+        .asx-pill {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            padding: 0.16rem 0.48rem;
+            border-radius: 6px;
+            background: var(--accent-blue-bg);
+            color: var(--accent-blue);
+            border: 1px solid rgba(96, 165, 250, 0.25);
+        }
+
+        .back-link {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-card);
+            transition: color 0.18s ease, border-color 0.18s ease;
+        }
+
+        .back-link:hover {
+            color: var(--text-primary);
+            border-color: var(--border-strong);
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4rem;
+        }
+
+        .policy-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 2.75rem 3rem;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        .policy-header {
+            border-bottom: 1px solid var(--border-subtle);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .policy-kicker {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent-emerald-bright);
+            margin-bottom: 0.4rem;
+        }
+
+        h1 {
+            font-size: clamp(1.9rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.5rem;
+        }
+
+        .updated-date {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        h2 {
+            font-size: 1.22rem;
+            font-weight: 700;
+            color: var(--accent-blue);
+            margin-top: 2rem;
+            margin-bottom: 0.65rem;
+            letter-spacing: -0.015em;
+        }
+
+        p, ul {
+            margin-bottom: 1.05rem;
+            color: var(--text-secondary);
+            font-size: 0.98rem;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.45rem;
+        }
+
+        strong {
+            color: var(--text-primary);
+        }
+
+        code {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.86em;
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid var(--border-subtle);
+            padding: 0.12rem 0.42rem;
+            border-radius: 5px;
+            color: var(--text-primary);
+        }
+
+        a {
+            color: var(--accent-emerald-bright);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            border-top: 1px solid var(--border-subtle);
+            background: #070B13;
+            padding: 2.25rem 1.5rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer .footer-links {
+            margin-top: 0.65rem;
+            display: flex;
+            justify-content: center;
+            gap: 1.25rem;
+            flex-wrap: wrap;
+        }
+
+        footer a {
+            color: var(--accent-blue);
+        }
+
+        @media (max-width: 640px) {
+            .policy-card {
+                padding: 1.75rem 1.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-bg" aria-hidden="true"></div>
+
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="icon.svg" alt="ASX Stock Tracker icon">
+                <span>ASX Stock Tracker</span>
+                <span class="asx-pill">ASX</span>
+            </a>
+            <a href="index.html" class="back-link">← Back to App</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="policy-card">
+            <div class="policy-header">
+                <div class="policy-kicker">Legal &amp; Privacy</div>
+                <h1>Privacy Policy</h1>
+                <p class="updated-date">Last updated: December 5, 2026</p>
+            </div>
+
+            <p>
+                <strong>ASX Stock Tracker</strong> is a paid, ad-free Android application developed by <strong>Alessandro Moraes</strong> (<a href="https://amoraes.dev">amoraes.dev</a>) for tracking Australian Securities Exchange (ASX) stocks and ETFs, viewing historical charts, receiving local price-drop notifications, and displaying home screen widgets.
+            </p>
+            <p>
+                In short: <strong>this app does not collect your personal data.</strong> There are no user accounts, no advertisements, no analytics or tracking SDKs, and no developer-operated backend servers.
+            </p>
+
+            <h2>1. Data We Collect</h2>
+            <p>
+                <strong>None.</strong> ASX Stock Tracker does not collect, store on external servers, sell, or share any personal, financial, or usage information about you.
+            </p>
+            <ul>
+                <li>No registration, login, email address, or profile is required.</li>
+                <li>No advertising networks, third-party analytics, or behavioral tracking libraries are included in the app.</li>
+                <li>App purchase and billing are handled exclusively by Google Play; the developer does not receive or have access to your payment details.</li>
+            </ul>
+
+            <h2>2. Data Stored Locally on Your Device</h2>
+            <p>
+                Everything you configure in ASX Stock Tracker is stored privately within Android's sandboxed app storage on your device:
+            </p>
+            <ul>
+                <li><strong>Watchlist &amp; Alarms:</strong> Your tracked ASX ticker symbols, display order, price-drop alarm rules, and alarm cooldown timestamps (stored in a local Room database).</li>
+                <li><strong>Cached Market Data:</strong> Recently fetched quotes and historical chart data cached locally so screens and widgets load quickly and remain viewable offline.</li>
+                <li><strong>App &amp; Widget Preferences:</strong> Your selected chart timeframe (<code>1D</code>–<code>1Y</code>) and which tracked stocks appear in each home screen widget instance (stored via Android DataStore).</li>
+            </ul>
+            <p>
+                <strong>Backup &amp; Deletion:</strong> If Android Auto Backup or device-to-device transfer is enabled in your Android system settings, Android may back up your local watchlist, alarms, and preferences to your personal Google account. You can delete individual stocks or alarms inside the app at any time, or clear app storage / uninstall the app to permanently remove all local data from your device.
+            </p>
+
+            <h2>3. Market Data &amp; Network Requests</h2>
+            <p>
+                To display current quotes, render historical charts, and evaluate your price-drop alarms, the app connects directly from your device over <strong>encrypted HTTPS</strong> (cleartext traffic is disabled) to third-party public market data services.
+            </p>
+            <ul>
+                <li>Requests contain only public ticker symbols (for example, <code>VAS.AX</code> or <code>CBA.AX</code>) and chart range/interval parameters.</li>
+                <li>No personal identifiers, portfolio share quantities, or account information are sent.</li>
+                <li>As with any direct internet request, standard connection metadata (such as your IP address and HTTP request headers) is visible to the upstream market data provider's servers according to their own privacy practices.</li>
+            </ul>
+
+            <h2>4. Background Sync &amp; Local Alarms</h2>
+            <p>
+                ASX Stock Tracker uses Android's <strong>WorkManager</strong> to refresh quotes, update your home screen widgets, and check your configured price-drop alarms approximately once per hour during ASX market hours (Monday–Friday, 10:00–16:00 Australia/Sydney) when an internet connection is available, as well as when you trigger a manual refresh. All alarm rule evaluations are performed locally on your device.
+            </p>
+
+            <h2>5. Permissions Explained</h2>
+            <p>The app requests only two Android permissions:</p>
+            <ul>
+                <li><strong>Internet (<code>INTERNET</code>):</strong> Required to retrieve public ASX quotes and historical price charts over HTTPS.</li>
+                <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional on Android 13+):</strong> Requested only so the app can display local notifications when one of your price-drop alarms triggers. You can decline or revoke this permission at any time in Android Settings and continue using the watchlist, charts, and widgets normally.</li>
+            </ul>
+
+            <h2>6. Google Play Platform Services</h2>
+            <p>
+                App distribution, purchases, updates, and—if enabled in your Android device settings—anonymized crash diagnostics are managed by Google Play under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+            </p>
+
+            <h2>7. Informational Disclaimer</h2>
+            <p>
+                Stock prices, charts, and alarm notifications are provided for informational purposes only and may be delayed or temporarily unavailable depending on upstream market data feeds. ASX Stock Tracker does not provide financial or investment advice.
+            </p>
+
+            <h2>8. Changes to This Privacy Policy</h2>
+            <p>
+                If this Privacy Policy is updated in the future (for example, when adding new app capabilities), the revised policy will be posted on this page with an updated "Last updated" date.
+            </p>
+
+            <h2>9. Contact</h2>
+            <p>
+                If you have any questions about this Privacy Policy or how ASX Stock Tracker handles data, please contact Alessandro Moraes at <a href="mailto:contact@amoraes.dev">contact@amoraes.dev</a>.
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Alessandro Moraes (<a href="https://amoraes.dev">amoraes.dev</a>). All rights reserved.</p>
+        <div class="footer-links">
+            <a href="index.html">ASX Stock Tracker</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="https://amoraes.dev">amoraes.dev</a>
+        </div>
+    </footer>
+</body>
+</html>
